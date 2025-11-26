@@ -1,0 +1,1396 @@
+.nav-link {
+    margin-left: 40px;
+}
+
+button {
+    background-color: white;
+    color: black;
+    font-size: 25px;
+}
+
+.dark-mode {
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+
+.info {
+    color: blue;
+    background-color: whitesmoke;
+    font-size: 20px;
+    font-style: italic;
+
+}
+
+.navber-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(15, 56, 15);
+    height: 60px;
+
+}
+
+.navbar img {
+    margin-right: 20px;
+
+}
+
+.button a {
+    text-decoration: none;
+    color: yellow;
+    font-size: 15px;
+    font-weight: bolder;
+
+}
+
+.fa-solid {
+    border: none;
+
+}
+
+.button {
+    list-style: none;
+}
+
+.navber-section img {
+    height: 120px;
+    width: 120px;
+}
+
+.contact {
+    color: red;
+}
+
+.navber-section ul li {
+    padding: 30px;
+    list-style: none;
+    display: inline;
+    text-align: center;
+
+}
+
+.navber-section ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.navber-section a:hover {
+    color: red;
+}
+
+.navber-section button {
+    background-color: transparent;
+    font-size: 15px;
+    height: 40px;
+    width: 140px;
+    border-radius: 25px;
+    border: none;
+
+}
+
+.staff {
+    border: 2px solid gray;
+    padding: 80px;
+}
+
+.staff h2 {
+    font-size: 3rem;
+}
+
+.director {
+    display: flex;
+    justify-content: center;
+    margin-top: 6rem;
+    margin-bottom: 6rem;
+}
+
+.director h1 {
+    margin-left: 8rem;
+}
+
+.director h3 {
+    margin-left: 8rem;
+}
+
+.director p {
+    color: rgb(1, 29, 1);
+    margin-top: 8rem;
+    font-size: 20px;
+    width: 50%;
+    padding-left: 8rem;
+    line-height: 1.5;
+}
+
+.director img {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+
+}
+
+.senator {
+    margin-left: -10rem;
+    padding-right: 80px;
+}
+
+#vision {
+    color: rgb(1, 124, 1);
+    font-weight: bolder;
+}
+
+.management {
+
+    background-image: url(images/to\ use\ \(2\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-left: -60px;
+}
+
+.mission {
+    color: blueviolet;
+    font-weight: bold;
+}
+
+.member {
+    /* border: 2px solid gray; */
+    margin-top: 20px;
+    background-color: transparent;
+}
+
+.member:hover {
+    scale: 1.5;
+}
+
+.member img {
+    width: 300px;
+    margin-top: 40px;
+    height: 300px;
+    border-radius: 50px;
+    align-items: center;
+    /* padding-left: -40px; */
+}
+
+.member h1 {
+
+    font-size: 30px;
+    font-weight: bolder;
+    margin-top: 10px;
+    text-align: center;
+    color: rgb(136, 4, 4);
+}
+
+.member p {
+    text-align: center;
+    font-size: 25px;
+    color: yellow
+}
+
+.member h2 {
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.director .btn a {
+    margin-top: 5rem;
+
+
+}
+
+.modal-body {
+    background-color: transparent;
+    color: rgb(2, 3, 0);
+    font-size: 16px;
+    width: 100%;
+
+}
+
+.modal-body p {
+    width: 100%;
+    margin-left: -6rem;
+    margin-top: -1rem;
+    color: rgb(19, 31, 2);
+}
+
+.modal-footer .btn {
+    margin-right: 2rem;
+}
+
+.article-section.modal-section {
+    background-color: green;
+}
+
+.rescue {
+    margin-top: 10px;
+    padding-top: 10px;
+    padding-bottom: 100px;
+    color: rgb(13, 14, 1);
+    background-image: url(images/SCHOOL\ 2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.rescue h3 {
+    font-size: 40px;
+    font-family: Georgia;
+    color: blue;
+    text-align: center;
+    padding: 10px;
+    font-weight: lighter;
+
+}
+
+.rescue p {
+    font-size: 30px;
+    color: rgb(72, 73, 3);
+    text-align: center;
+}
+
+.rescue h2 {
+    font-size: 50px;
+    color: rgb(72, 73, 3);
+    font-family: Georgia;
+    width: 10%px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.ham {
+    display: none;
+}
+
+.article-section {
+    margin-right: 60px;
+    margin-left: 60px;
+    display: flex;
+}
+
+.value img {
+    height: 500px;
+    width: 500px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.title {
+    font-size: 60px;
+    font-style: normal;
+    color: blue;
+}
+
+.article-section h1 {
+    margin-top: 30px;
+    font-size: 50px;
+    line-height: 1.5;
+    width: 450px;
+    font-family: Georgia;
+    color: rgb(4, 78, 4);
+}
+
+.article-section p {
+    font-family: "Oleo Script", system-ui;
+    float: right;
+    font-size: 20px;
+    line-height: 1.5;
+    width: 50%;
+    font-style: italic;
+    color: rgb(30, 31, 4);
+}
+
+.article-section img {
+    height: 600px;
+    width: 500px;
+    border-radius: 50%;
+}
+
+.header {
+    margin-right: 150px;
+
+}
+
+.header img {
+    width: 400px;
+    height: 400px;
+    border-radius: 5px;
+}
+
+.header h1 {
+    font-weight: lighter;
+    margin-left: 150px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.header {
+    padding: 2rem;
+    margin-bottom: 3rem;
+    margin-left: -100px;
+}
+
+.header-man {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-left: 150px;
+}
+
+.author {
+
+    font-size: 20px;
+    color: rgb(158, 3, 3);
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.header-man div {
+    border: 2px solid gray;
+    width: 400px;
+    margin: 20px;
+}
+
+.header-man a {
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: lighter;
+
+}
+
+.header-man .m1 {
+    font-size: 25px;
+}
+
+.header-man h6 {
+    font-size: 25px;
+    color: rgb(19, 4, 133);
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#about {
+    background-color: transparent;
+    padding: 80px;
+    font-family: "Oleo Script", system-ui;
+    font-weight: 700px;
+    font-style: normal;
+}
+
+#about h2 {
+    font-size: 40px;
+    text-align: center;
+    font-weight: bolder;
+    color: blueviolet;
+}
+
+.m2 {
+    color: blue;
+    font-size: 30px;
+    text-align: center;
+}
+
+section div {
+    margin-left: 100px;
+}
+
+.article-content {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    cursor: pointer;
+}
+
+.article-content:hover {
+    scale: 1;
+}
+
+.article-content div {
+    margin-left: 10px;
+    gap: 10px;
+}
+
+.article-content p {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+article h3 {
+    font-weight: lighter;
+    font-size: 30px;
+
+}
+
+article .m2 {
+    width: 400px;
+    margin-top: 30px;
+    line-height: 1.5;
+}
+
+section h2 {
+    color: green;
+    font-size: 30px;
+}
+
+.m2 {
+    font-weight: bolder;
+    font-size: 18px;
+}
+
+.article-content img {
+    gap: 15px;
+    border-radius: 20px;
+    height: 300px;
+    width: 300px;
+}
+
+.article-content img:hover {
+    scale: 1.2;
+}
+
+.article-content p {
+    color: blue;
+    line-height: 1.5;
+
+}
+
+.article-content h3 {
+    font-size: 25px;
+    font-weight: lighter;
+    padding-bottom: 30px;
+}
+
+.age {
+    color: rgb(92, 2, 2);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-session img {
+    width: 400px;
+    height: 400px;
+}
+
+/* Style inputs, select elements and textareas */
+input[type=text],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+/* Style the label to display next to the inputs */
+label {
+    padding: 12px 12px 12px 0;
+    display: inline-block;
+}
+
+/* Style the submit button */
+input[type=submit] {
+    background-color: #04AA6D;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    float: right;
+}
+
+.aside {
+    background-color: blueviolet;
+}
+
+/* Style the container */
+.container {
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+/* Floating column for labels: 25% width */
+.col-25 {
+    float: left;
+    width: 25%;
+    margin-top: 6px;
+}
+
+/* Floating column for inputs: 75% width */
+.col-75 {
+    float: left;
+    width: 75%;
+    margin-top: 6px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+
+    .col-25,
+    .col-75,
+    input[type=submit] {
+        width: 100%;
+        margin-top: 0;
+    }
+}
+
+
+/* .nav-session {
+    display: flex;
+    text-align: center;
+    margin-left: 4rem;
+     background-image: url(images/Elementary\ school\ __\ Behance.jpg); 
+    border-bottom-left-radius: 50%;
+    border-top-right-radius: 50%; 
+    height: 100vh;
+    width: 100%;
+
+}
+
+.nav-session input {
+    margin-top: -40px;
+    font-size: 20px;
+    padding-right: 15%;
+    padding-left: 5px;
+    padding-bottom: 2%;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    border: 2px solid;
+}
+.nav-session img {
+    margin-left: 120px;
+    height: 500px;
+    width: 500px;
+}
+
+.nav-session main {
+    
+}
+
+.set {
+    margin-left: 10px;
+    font-weight: bold;
+    color: black;
+}
+
+.nav-session textarea {
+    font-size: 20px;
+    padding-right: 30%;
+    padding-bottom: 3%;
+    border: 2px solid;
+}
+
+.navber-session .gender {
+    font-size: 60px;
+    color: blue;
+}
+
+.text {
+    color: blue;
+}
+
+.nav-session p {
+    color: rgb(3, 3, 149);
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: bolder;
+    padding-top: 20px;
+}
+
+.nav-session h1 {
+    margin-left: 5rem;
+    color: rgb(87, 6, 6);
+    font-size: 60px;
+    margin-top: -50px;
+    padding-top: 30px;
+}
+
+.nav-session button {
+    margin-top: 20px;
+    height: 50px;
+    background-color: rgb(9, 87, 61);
+    border-color: yellowgreen;
+    border: none;
+    border-radius: 20px;
+    width: 10%;
+}
+
+label {
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.male {
+    color: red;
+    font-size: 20px;
+}
+
+.nav-session button a {
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-session button a:hover {
+    color: red;
+}
+
+.chose {
+    font-size: 30px;
+    font-weight: bolder;
+    color: rgb(63, 3, 3);
+}
+
+.select {
+    margin-top: 30px;
+     background-color:rgb(9, 87, 61);
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 20px;
+    height: 50px;
+    width: 8%;
+}   */
+
+/* form validation */
+
+.container {
+    color: rgb(83, 81, 81);
+    max-width: 300px;
+    background: rgb(0, 29, 0);
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(105, 100, 100, 0.1);
+}
+
+.container h2 {
+    font-size: 40px;
+    font-weight: lighter;
+    color: white;
+    text-align: center;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+}
+
+.container h3 {
+    font-size: 40px;
+    font-weight: lighter;
+    color: white;
+    text-align: center;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    font-size: 30px;
+    font-weight: lighter;
+    display: block;
+    margin-bottom: 20px;
+
+}
+
+input,
+select {
+    width: 100%;
+    padding: 20px;
+    font-size: 15px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+input.error,
+select.error {
+    border-color: red;
+
+}
+
+.form-group input {
+    color: blue;
+    font-size: 20px;
+}
+
+.form-group label {
+    color: whitesmoke;
+}
+
+.error-message {
+    color: red;
+    font-size: 15px;
+    margin-top: 4px;
+    display: block;
+}
+
+.container button {
+    width: 50%;
+    padding: 12px;
+    border: none;
+    background: #0073ff;
+    color: #fff;
+    font-size: 17px;
+    border-radius: 6px;
+    margin-left: 17rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: yellowgreen;
+}
+
+.success-message {
+    color: green;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 16px;
+}
+
+
+
+.culture {
+    display: flex;
+    margin-top: 80px;
+    justify-content: space-around;
+    /* background-color: rgb(69, 72, 164); */
+    padding-top: 40px;
+    padding-left: 40px;
+    gap: 12%;
+    height: 50vh;
+    background-image: url(images/moritz-mentges-5n344kd65Bw-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    animation: lanre;
+    animation-play-state: running;
+    animation-iteration-count: initial;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-duration: 10s;
+
+
+}
+
+.culture img {
+    background-color: black;
+}
+
+@keyframes lanr {
+    from {
+        margin-left: 100%;
+    }
+
+    to {
+        margin-left: 0;
+    }
+}
+
+@keyframes myScale {
+    50% {
+        transform: scale(0.5, 0.5);
+    }
+}
+
+.container h1 {
+    text-align: center;
+    font-size: 40px;
+    color: rgb(2, 2, 48);
+
+}
+
+.container p {
+    text-align: center;
+    font-size: 40px;
+    color: blue;
+}
+
+.culture img {
+    height: 100px;
+    width: 100px;
+}
+
+.culture ul li {
+    list-style: none;
+    padding-top: 20px;
+}
+
+.culture ul li a {
+    margin-left: -20px;
+    text-decoration: none;
+    font-size: 20px;
+    color: whitesmoke;
+    font-weight: bold;
+}
+
+.culture div h2 {
+    color: goldenrod;
+}
+
+.social img {
+    height: 40px;
+    width: 40px;
+}
+
+footer .address p {
+    font-size: 20px;
+    font-weight: bolder;
+    font-style: italic;
+    line-height: 1.5;
+    font-family: Georgia;
+    color: goldenrod;
+}
+
+.icon-bar {
+    width: 60px;
+    /* Set a specific width */
+    background-color: transparent;
+    /* Dark-grey background */
+}
+
+.icon-bar a {
+    display: block;
+    /* Make the links appear below each other instead of side-by-side */
+    text-align: center;
+    /* Center-align text */
+    padding: 10px;
+    /* Add some padding */
+    transition: all 0.3s ease;
+    /* Add transition for hover effects */
+    color: white;
+    /* White text color */
+    font-size: 36px;
+    /* Increased font-size */
+}
+
+.icon-bar a:hover {
+    background-color: yellowgreen;
+    /* Add a hover color */
+}
+
+.active {
+    background-color: transparent;
+    /* Add an active/current color */
+}
+
+.email {
+
+    font-style: italic;
+}
+
+/* width */
+::-webkit-scrollbar {
+    width: 15px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px grey;
+    border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: green;
+    border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: yellowgreen;
+}
+
+@media only screen and (max-width:850px) {
+    .header-section {
+        flex-direction: column;
+
+    }
+
+    .header-section ul li {
+        display: none;
+    }
+
+    .header-section img {
+        margin-top: -30px;
+        padding-left: -40px;
+        margin-left: -200px;
+    }
+
+    .button {
+        margin-top: -80px;
+        margin-left: 150px;
+    }
+
+    .button li a {
+        font-size: 12px;
+    }
+
+    #date {
+        margin-top: 50px;
+    }
+
+    .button .ham {
+        width: 50px;
+        height: 50px;
+        display: flex;
+        margin-left: 170px;
+        margin-top: -45px;
+    }
+
+    .staff {
+        border: 2px solid gray;
+        padding: 80px;
+    }
+
+    .staff h2 {
+        margin-top: 3rem;
+        margin-left: -1rem;
+        font-size: 2rem;
+        color: rgb(0, 75, 0);
+        width: 150%;
+    }
+
+    .director {
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 6rem;
+        margin-bottom: 6rem;
+    }
+
+    .director h1 {
+        margin-left: 10rem;
+    }
+
+    .senator h3 {
+        margin-left: 5rem;
+    }
+
+    .director p {
+        color: rgb(1, 29, 1);
+        margin-top: 2rem;
+        margin-left: -16rem;
+        font-size: 20px;
+        width: 250%;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .director img {
+        width: 300px;
+        height: 300px;
+        border-radius: 10%;
+        margin-left: 6rem;
+
+    }
+
+    .modal-body {
+        margin-right: 5rem;
+    }
+
+    .modal-body p {
+        margin-top: 6rem;
+        margin-left: -10rem;
+        width: 130%;
+        color: blue;
+        line-height: 1.5;
+
+
+    }
+
+    .modal-footer .btn {
+        margin-right: 5rem;
+    }
+
+    .senator {
+        margin-left: -10rem;
+        padding-right: 80px;
+    }
+
+    .senator h1 {
+        margin-top: 2rem;
+        width: 100%;
+        color: blueviolet
+    }
+
+    .senator h3 {
+        width: 100%;
+        margin-left: 10rem;
+    }
+
+    #vision {
+        color: rgb(1, 124, 1);
+        font-weight: bolder;
+        margin-bottom: -4rem;
+    }
+
+    .management {
+        display: contents;
+        background-image: url(images/wrs-tm-pl-sv1Vgc4paVA-unsplash.jpg);
+        grid-template-columns: repeat(1, 1fr);
+        margin-right: 8rem;
+    }
+
+    .member {
+        /* border: 2px solid gray; */
+        margin-top: 20px;
+        background-color: white;
+
+    }
+
+    .member img {
+
+        width: 300px;
+        margin-top: 2rem;
+        height: 300px;
+        border-radius: 50px;
+        align-items: center;
+        margin-left: -8rem;
+    }
+
+    .member h1 {
+        font-size: 25px;
+        width: 150%;
+        margin-top: 10px;
+        margin-left: -80px;
+        text-align: center;
+        color: rgb(90, 0, 0);
+    }
+
+    .member p {
+        text-align: center;
+        font-size: 20px;
+        margin-left: -60px;
+        color: rgb(7, 3, 3);
+    }
+
+    .member h2 {
+        color: blue;
+        text-align: center;
+        margin-left: -5rem;
+        font-size: 20px;
+        margin-top: -1rem;
+    }
+
+    .director .btn {
+        margin-top: -1rem;
+    }
+
+    .modal-body {
+        background-color: transparent;
+        color: rgb(2, 3, 0);
+        font-size: 16px;
+
+
+    }
+
+    .article-section h1 {
+        font-size: 40px;
+        margin-right: 20px;
+        width: 100%;
+    }
+
+    .article-section p {
+        text-align: center;
+        font-size: 20px;
+        width: 110%;
+        margin-left: 6rem;
+    }
+
+    .title {
+        font-size: 25px;
+
+    }
+
+    .article-section img {
+        width: 300px;
+        height: 300px;
+        margin-top: 20px;
+        margin-left: 1rem;
+    }
+
+    .article-section .btn {
+        display: none;
+    }
+
+    .header h1 {
+        font-size: 30px;
+        width: 120%;
+        margin-left: 30px;
+        font-weight: bold;
+        margin-left: 8rem;
+    }
+
+    .header-man {
+        display: contents;
+        grid-template-columns: repeat (1, 1fr);
+
+    }
+
+    .header-man div {
+        border: none;
+    }
+
+    .header-man img {
+        margin-left: 40px;
+        margin-left: 4rem;
+    }
+
+    .header-man .author {
+        margin-left: 4rem;
+    }
+
+    .header-man p {
+        margin-left: 40px;
+        text-align: center;
+        width: 100%;
+        margin-top: -30px;
+    }
+
+    .header-man h6 {
+        margin-left: 8rem;
+        padding-bottom: 1rem;
+    }
+
+    section {
+        margin-top: -100px;
+    }
+
+    section .m2 {
+        font-size: 30px;
+        text-align: center;
+        width: 200%;
+        color: blue;
+        margin-left: -9rem;
+    }
+
+    #about h2 {
+        font-size: 40px;
+        width: 180%;
+        margin-left: -6rem;
+    }
+
+    .article-content {
+        display: contents;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .article-content div {
+        margin-top: 20px;
+        color: black;
+    }
+
+    .article-content img {
+        margin-left: -2rem;
+    }
+
+    .article-content p {
+        font-size: 25px;
+        margin-top: 10px;
+
+    }
+
+    .article-content h3 {
+        font-size: 20px;
+        margin-top: -10px;
+    }
+
+    .chose {
+        color: red;
+    }
+
+    .age {
+        margin-top: -40px;
+    }
+
+    section div {
+        margin-left: 50px;
+        margin-top: -40px;
+    }
+
+    .nav-session {
+        flex-direction: column;
+        margin-top: -100px;
+        text-align: center;
+        /* background-image: url(images/Elementary\ school\ __\ Behance.jpg);
+        background-size: cover; */
+        height: 100vh;
+        width: 100%;
+
+    }
+
+    .nav-session input {
+        font-size: 20px;
+        padding-right: 15%;
+        padding-left: 5px;
+        padding-bottom: 2%;
+        margin-bottom: 25px;
+        border-radius: 20px;
+        border: none;
+    }
+
+    .set {
+        margin-left: 10px;
+        font-weight: bold;
+        color: black;
+    }
+
+    .nav-session textarea {
+        font-size: 20px;
+        padding-right: 30%;
+        padding-bottom: 3%;
+        border: none;
+    }
+
+    .navber-section .gender {
+        font-size: 60px;
+        color: blue;
+    }
+
+    .text {
+        color: blue;
+    }
+
+    .nav-session p {
+        color: rgb(3, 3, 149);
+        margin-bottom: 20px;
+        font-size: 50px;
+        padding-top: 20px;
+    }
+
+    .nav-session h1 {
+        color: rgb(87, 6, 6);
+        font-size: 60px;
+        margin-top: 50px;
+        padding-top: 30px;
+    }
+
+    .nav-session button {
+        margin-top: 20px;
+        background-color: rgb(9, 87, 61);
+        border-color: yellowgreen;
+        border: none;
+        border-radius: 20px;
+        margin: 20px;
+        width: 30%;
+
+    }
+
+    .gender {
+        color: red;
+        font-size: 20px;
+    }
+
+    .male {
+        color: red;
+        font-size: 20px;
+    }
+
+    .nav-session button a {
+        font-size: 20px;
+        text-decoration: none;
+        color: white;
+    }
+
+    .nav-session button a:hover {
+        color: red;
+    }
+
+    .chose {
+        font-size: 20px;
+        margin-left: 2rem;
+        font-weight: bolder;
+        color: rgb(63, 3, 3);
+    }
+
+    .select {
+        margin-top: 30px;
+        /* background-color:rgb(9, 87, 61); */
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 20px;
+        height: 50px;
+        width: 30%;
+        margin: 20px;
+    }
+
+    .nav-session p {
+        font-size: 30px;
+        font-weight: bold;
+    }
+
+    .form-group label {
+        font-size: 25px;
+    }
+
+    .container h2 {
+        color: yellowgreen;
+    }
+
+    .container h3 {
+        color: yellowgreen;
+    }
+
+    .container button {
+        margin-left: 4rem;
+        margin-top: 4rem;
+    }
+
+
+    .culture {
+        flex-direction: column;
+        height: 230vh;
+        margin-top: 120px;
+
+    }
+
+    .culture img {
+        margin-top: -8rem;
+        margin-bottom: -23rem;
+        margin-left: 7rem;
+    }
+
+    .culture .divv {
+        margin-top: -25rem;
+        margin-left: 6rem;
+        font-size: 25px;
+
+    }
+
+    .culture .email {
+        margin-left: -6rem;
+    }
+
+    .culture .alone {
+        margin-left: 6rem;
+    }
+
+    .icon-bar {
+        margin-top: -25rem;
+        margin-left: 7rem;
+
+    }
+
+    .webkit-scrollbar {
+        display: contents;
+    }
+
+    
+}

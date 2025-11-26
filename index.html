@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="icon" href="images/Gemini_Generated_Image_dhh0qhdhh0qhdhh0-removebg-preview.png">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <marquee behavior="" direction="" class="info">2025/2026 Admission in progress...
+        <span class="contact"> Be one of the future leaders</span>
+    </marquee>
+
+    <nav class="navbar navbar-expand-lg bg-success">
+        <div class="container-fluid">
+            <img src="images/B.png" alt="" width="70px" height="70px" p=40px>
+            <a class="navbar-brand text-light" href="#"><b>DMCGA</b></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+                aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                    <li class="nav-item">
+                        <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            About Us
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#management">Management</a></li>
+                            <li><a class="dropdown-item" href="#vision">vision</a></li>
+                            <li><a class="dropdown-item" href="#special">Facilities</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Join Us
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#list">Admission</a></li>
+                            <li><a class="dropdown-item" href="#">Testimonial</a></li>
+                            <li><a class="dropdown-item" href="#join-us">Contact</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                        </ul>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true"></a>
+                    </li>
+                    <button onclick="myFunction()"><i class="fa-solid fa-moon style=" border:none;></i></button>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- navber ends here -->
+
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel fixed">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/to use.jpg" class="d-block w-100" alt="..." width="100px" height="600px">
+            </div>
+            <div class="carousel-item">
+                <img src="images/Beautiful campus view of a top school in Dwarka….jpg" class="d-block w-100" alt="..."
+                    width="100px" height="600px">
+            </div>
+            <div class="carousel-item">
+                <img src="images/Gallery of Newly-built North Campus of Shenzhen….jpg" class="d-block w-100" alt="..."
+                    width="100px" height="600px">
+            </div>
+
+            <div class="carousel-item">
+                <img src="images/management.jpg" class="d-block w-100" alt="..." width="100px" height="600px">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- about begin -->
+
+    <section class="staff">
+        <h2 id="management">Meet The Mangement</h2>
+        <div class="director">
+            <div class="senator">
+                <img src="images/senator.jpg" alt="">
+                <h1>Sen. O. Amos</h1>
+                <h3>Executive Director</h3>
+            </div>
+            <p>In the year 2030, Sen. Olanrewaju Amos, a visionary educationist, politician, businessman, and tech
+                enthusiast, founded Delightful Mission Of Christ Global Academy with a bold mission: <span
+                    class="mission">to build future generations that will
+                    create well-defined societies and shape the world through technology.</span>
+
+                Located in the heart of Nigeria, Delightful Mission Of Christ Global Academy is a premier institution
+                dedicated to <span id="vision">providing
+                    world-class education, fostering innovation, and empowering students to become leaders in their
+                    chosen
+                    fields. With a focus on STEM education, coding, and technology, the school aims to equip students
+                    with the skills needed to thrive in a rapidly changing world.</span><br><br>
+
+                <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#myModal">
+                    Learn More
+                </button>
+            </p>
+
+            <!-- The Modal -->
+            <div class="modal" id="myModal">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Senator Olanrewaju Amos</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            <p>Sen. Olanrewaju Amos is a Nigerian educationist, politician, and businessman with a
+                                unique
+                                blend of skills in technology, specifically coding. As an educationist, he's passionate
+                                about improving the education system. As a politician, he's committed to driving change.
+                                As
+                                a businessman, he's driven by innovation. And with his coding skills, he's bridging the
+                                tech
+                                gap in Nigeria, one line of code at a time. A true polymath, Sen. Amos is making waves
+                                in
+                                multiple fields!</p>
+
+
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="management">
+            <div class="member">
+                <div>
+                    <img src="images/Mr, Ben.jpg" alt="">
+                </div>
+                <h1>Mr. Benjamen Agozie</h1>
+                <p>H.O.D (Sciences)</p>
+                <h2>+2349075642344</h2>
+            </div>
+
+            <div class="member">
+                <div>
+                    <img src="images/Miss Debra.jpg" alt="">
+                </div>
+                <h1>Mrs Deborah Olanrewaju</h1>
+                <p>H.O.D (Humanities)</p>
+                <h2>+2348137230557</h2>
+            </div>
+            <div class="member">
+                <div>
+                    <img src="images/Mr. Adebayo.jpg" alt="">
+                </div>
+                <h1>Mr. Adebayo</h1>
+                <p>H.O.D (Examinations)</p>
+                <h2>+2347075642653</h2>
+            </div>
+
+            <div class="member">
+                <div>
+                    <img src="images/Mrs ABIGAIL.jpg" alt="">
+                </div>
+                <h1>Mrs Abigail Badmus</h1>
+                <p>H.O.D (Student Affairs)</p>
+                <h2>+2348067456423</h2>
+
+            </div>
+
+            <div class="member">
+                <div>
+                    <img src="images/Mrs Matthew.jpg" alt="">
+                </div>
+                <h1>Mrs Rhoda Martins</h1>
+                <p>H.O.D (Arts & Cultures)</p>
+                <h2>+2348175642311</h2>
+            </div>
+
+            <div class="member">
+                <div>
+                    <img src="images/Engr Oluwole.jpg" alt="">
+                </div>
+                <h1>Mr. Oluwole Samuel</h1>
+                <p>H.O.D (Engineering)</p>
+                <h2>+2347033958218</h2>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- <navber>
+        <div class="navber-section">
+            
+            <ul>
+
+                <li><button><a href="">DM'Hall</a></button></li>
+                <li><button><a href="#special">Home</a></button></li>
+                <li><button><a href="#report">Activities</a></button></li>
+                <li><button><a href="#report">Join US</a></button></li>
+            </ul>
+            <div class="button">
+                <li> <button><a href="#view">About Us</a></button></li>
+                <img src="images/icon-hamburger.svg" alt="" class="ham">
+
+            </div>
+
+            <h3 id="date"></h3>
+        </div>
+        <div class="rescue">
+            <h2>Preparing learners for the jobs of the future.</h2>
+            <h3>❝Our pupils face an ever-dynamic world ahead in which the jobs we are preparing them for do not yet
+                exist.❞</h3>
+            <button><a href="">Call Us Today</a></button>
+        </div>
+    </navber> -->
+
+    <!-- navber section closes -->
+    <article>
+        <main class="article-section">
+            <div>
+
+                <h1>Welcome To DMCGA</h1>
+                <p data-aos="fade-left" data-aos-duration="3000"> <span class="title">About Us
+
+                    </span> <br>DMCGA is an excellent school, providing high-quality education
+                    both in the classroom and through a wide range of co-curricular activities. 
+                    We have a history
+                    of high performance and put much of our success down to being an inclusive school
+                    at the heart of the community we serve.
+
+                    We have high aspirations for all our students, and our goal is to improve the life chances of every
+                    learner,
+                    irrespective of their starting point.  We believe that achievement leads to opportunity and choice,
+                    and this underpins all of our work in school.
+
+                    We take the business of teaching and learning extremely seriously.  Students are valued as
+                    individuals and
+                    we are passionately committed to their achievement, personal growth, and excellence in everything we
+                    do. 
+                    Students are encouraged to thrive in all areas of learning, in the classroom, and beyond. 
+                    <br><br>
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#myModal">
+                        Learn More
+                    </button>
+                </p>
+                <img src="images/my pic 2.jpg" alt="" data-aos="fade-right" data-aos-duration="3000">
+
+            </div>
+
+            <!-- The Modal -->
+            <div class="modal" id="myModal">
+                <div class="modal-dialog">
+                    <div class="modal">
+
+                        <!-- Modal Header -->
+                        <div class="modal">
+                            <h4 class="modal">DMCGA</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            We are
+                            dedicated
+                            to providing an inspiring curriculum that is based on the acquisition of knowledge, fosters
+                            curiosity and a love of learning.
+
+                            DMCGA is a family. There is a real sense of community here. We teach our students to be
+                            considerate of
+                            each other, to be tolerant and respectful, to be socially responsible, and to care not only
+                            for the
+                            school but for
+                            the wide community that we belong to. We also want our young people to be ambitious and not
+                            settle
+                            for the second-best
+                            or the path of least resistance. Together, we recognise that the road to success includes
+                            barriers
+                            and occasional failure,
+                            but we work in unison to build emotional and academic resilience.
+
+
+                        </div>
+
+        </main>
+    </article>
+
+    <!-- article section ends -->
+    <header class="header" data-aos="zoom-in-up">
+        <h1 id="special">Why Is Our Schoool Special?</h1>
+
+        <main class="header-man">
+            <div>
+                <img src="images/17 Dicas de Decoração de Sala de Aula Educação….jpg" alt="">
+                <h6>Confortable Dinning Hall</h6>
+                <p class="author">The school's dining hall is a vibrant hub where students gather to refuel. It's
+                    recharge. Spacious and attractive, it's a haven that combines comfort, functionality, and style.
+                    Ample seating, modern decor, and a variety of meal options create a welcoming atmosphere, making
+                    mealtime a pleasure.</p>
+            </div>
+            <div>
+                <img src="images/A new, modern, open-plan building frames this….jpg" alt="">
+                <h6>Condusive Classrooms</h6>
+                <p class="author">A condusive, well-ventilated classrooms designed to inspire and engage students,
+                    providing a
+                    comfortable and stimulating environment that fosters academic excellence. Spacious and attractive,
+                    these rooms combine modern amenities with a warm and inviting atmosphere. Ergonomic seating, ample
+                    natural light, and cutting-edge technology create an ideal setting for learning.</p>
+
+
+            </div>
+            <div>
+                <img src="images/Altona Meadows Montessori Academy is a south-west….jpg" alt="">
+                <h6>A Beautiful Play Ground</h6>
+                <p class="author">The school's playground is a vibrant oasis where students can unleash their energy,
+                    creativity, and enthusiasm. Spacious and attractive, this playground is a haven for recreation,
+                    socialization, and adventure.</p>
+            </div>
+            <div>
+                <img src="images/Dwight C_ Schar Hall and Steers Pavilion — Robert….jpg" alt="">
+                <h6>A Beautiful Environment For Learners</h6>
+                <p class="author">The school's resting point is a tranquil haven where students can recharge and refresh
+                    their minds. Spacious and attractive, this cozy nook is designed to provide a peaceful escape from
+                    the hustle and bustle of school life. Plush seating, soothing colors, and calming decor create a
+                    relaxing atmosphere, perfect for reading, chatting, or simply unwinding.</p>
+            </div>
+
+        </main>
+    </header>
+
+
+    <!-- header section ends -->
+
+    <section id="about" data-aos="zoom-in-down">
+
+        <div data-aos="fade-right" data-aos-duration="3000">
+            <h2 id="view">View Our Facilities</h2>
+            <p class="m2">Beautiful school facilities provide students with a comfortable and inspiring environment that
+                fosters learning, creativity, and overall well-being</p>
+        </div>
+
+        <main class="article-content">
+
+            <div>
+
+                <img src="images/zhang lu rang _ when i fly towards you _ cdrama.jpg" alt="">
+                <P>Teachers Liberary</P>
+                <h3>Capacity <span class="age">50 Seaters</span>
+
+
+            </div>
+
+            <div>
+                <img src="images/Think Academy by Dorman Associates _ Bay Area….jpg" alt="">
+                <P>Air-Conditioned Modern Classrooms</P>
+                <h3>Capacity <span class="age">25 Seaters</span>
+
+
+            </div>
+
+            <div>
+                <img src="images/Beautiful campus view of a top school in Dwarka….jpg" alt="">
+                <P>Playground Extension</P>
+                <h3>Capacity <span class="age">200 Students </span>
+            </div>
+            <div>
+                <img src="images/Schools.jpg" alt="">
+                <P>Modern Day Student Liberary</P>
+                <h3> Capacity <span class="age">250 Seaters</span>
+
+            </div>
+
+            <div>
+                <img src="images/SCHOOL.jpg" alt="">
+                <P>The Coloured Spot</P>
+                <h3>Capacity <span class="age">200 Seaters</span>
+
+            </div>
+
+            <div>
+                <img src="images/Gallery of Newly-built North Campus of Shenzhen….jpg" alt="">
+                <P>Main Bowl</P>
+                <h3>Capacity <span class="age">500 Seaters</span>
+
+            </div>
+            <div>
+                <img src="images/Elementary school __ Behance.jpg" alt="">
+                <P>Premises (Area View)</P>
+                <h3>Land Area <span class="age">5000 square metres</span>
+
+            </div>
+
+            <div>
+                <img src="images/Dwight C_ Schar Hall and Steers Pavilion — Robert….jpg" alt="">
+                <P>Dinning with <span class="age">250 Seaters</span></P>
+            </div>
+
+
+
+        </main>
+    </section>
+
+    <!-- 
+        <h1>Registration Form</h1>
+    <p>Student Information -->
+
+
+    <!-- section ends here -->
+
+
+    <!-- <div class="container nav-session">
+        <h1>Registration Form</h1>
+        
+        <div class="row">
+            <div class="col-lg-12 col-md-4 col-12">
+                <img src="images/yusuf-shamsudeen-Rt8ZeO55E40-unsplash.jpg" alt="">
+                <p>Fill Out Your Details In The Spaces Provided Below:</p>
+            </div>
+
+            <div class="col-lg-12 col-md-8 col-12">
+                <form action="action_page.php">
+                    <div class="row">
+                        <div class="col-25">
+                            <label for="fname">Your Full Name</label>
+                        </div>
+                        <div class="col-75">
+                            <input type="text" id="fname" name="firstname" placeholder="First Name First..">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-25">
+                            <label for="lname">Address</label>
+                        </div>
+                        <div class="col-75">
+                            <input type="text" id="lname" name="lastname" placeholder="Home Address..">
+                        </div>
+                    </div>
+
+
+                    <div class="row">
+                        <div class="col-25">
+                            <label for="country">Class Applying For</label>
+                        </div>
+                        <div class="col-75">
+                            <select id="country" name="country">
+                                <option value="australia">Grade 7</option>
+                                <option value="canada">Grade 8</option>
+                                <option value="usa">Grade 9</option>
+                                <option value="usa">Grade 10</option>
+                                <option value="usa">Grade 11</option>
+                                <option value="usa">Grade 12</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-25">
+                            <label for="subject">Reasons For Enrolment</label>
+                        </div>
+                        <div class="col-75">
+                            <textarea id="subject" name="subject" placeholder="Write something.."
+                                style="height:200px"></textarea>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <input type="submit" value="Submit">
+                    </div>
+                </form>
+            </div>
+        </div>
+
+
+    </div> -->
+
+    <!-- <form action="" id="list" id="MyForm" onsubmit="return validateForm()">
+                    <p id="errorMessage"></p>
+
+                    <input type="text" placeholder="Enter Your Full Name" class="set" required id="fname"><br>
+
+                    <input type="text" placeholder="Home Address" class="set" required id="address"><br>
+
+                    <input type="number" placeholder="Phone Number" class="set" id="contact"><br>
+
+                    <input type="date" placeholder=" (Date Of Birth)" class="set"><br>
+
+
+                    <label for="" value="gender" id="gender"><br>Gender:
+
+                        <input type="radio" value="gender" value="Male">Male</label>
+
+                    <label><input type="radio" value="gender" value="Female">Female</label><br>
+            </div>
+
+            <div>
+                <input type="text" placeholder="Parents/Guidians Full Name" class="set" required id="fname"><br>
+
+                <input type="text" placeholder="Office Address" class="set" required id="address"><br>
+
+                <input type="number" placeholder="Contact" class="set" id="contact"><br>
+
+
+                <label>
+                    <input type="checkbox" id="terms"> I agree to the terms and conditions
+                </label><br><br>
+
+                <textarea name="text" id="" placeholder="Reason For Enrolment" class="set"></textarea><br>
+
+                <label for="" class="chose"><b>Class Applying For</b></label>
+                <select name="" id="" class="select">
+
+                    <option value="">Grade 7</option>
+                    <option value="">Grade 8</option>
+                    <option value="">Grade 9</option>
+                    <option value="">Grade 10</option>
+                    <option value="">Grade 11</option>
+                    <option value="">Grade 12</option>
+                </select>
+                <button onclick="submitMessage()">Submit</button><br><br>
+
+            </div> 
+
+ -->
+
+
+    <!-- main section ends -->
+
+
+    <!-- form -->
+    <aside>
+        <div class="container">
+            <form id="regForm">
+                <h2>Student Registration Form</h2>
+
+                <!-- Personal Information -->
+                <div class="form-group">
+                    <label>First Name:</label>
+                    <input type="text" id="firstName" placeholder="Enter first name">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Middle Name:</label>
+                    <input type="text" id="middleName" placeholder="Enter middle name">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Last Name:</label>
+                    <input type="text" id="lastName" placeholder="Enter last name">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Home Address:</label>
+                    <input type="text" id="homeAddress" placeholder="Enter home address">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>State of Origin:</label>
+                    <input type="text" id="stateOrigin" placeholder="Enter state of origin">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Local Government Area:</label>
+                    <input type="text" id="lga" placeholder="Enter LGA">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Date of Birth:</label>
+                    <input type="date" id="dob">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Contact Address:</label>
+                    <input type="text" id="contactAddress" placeholder="Enter contact address">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <select id="gender">
+                        <option value="">Select gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address:</label>
+                    <input type="email" id="email" placeholder="Enter email address">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Class Applying Into:</label>
+                    <select id="classApplying">
+                        <option value="">Select class</option>
+                        <option>Grade 7</option>
+                        <option>Grade 8</option>
+                        <option>Grade 9</option>
+                        <option>Grade 10</option>
+                        <option>Grade 11</option>
+                        <option>Grade 12</option>
+                    </select>
+                    <small class="error-message"></small>
+                </div>
+
+                <!-- Parent Information -->
+                <h3>Parent/Guardian Information</h3>
+
+                <div class="form-group">
+                    <label>Parent/Guardian Name:</label>
+                    <input type="text" id="parentName" placeholder="Enter parent/guardian name">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Parent/Guardian Address:</label>
+                    <input type="text" id="parentAddress" placeholder="Enter parent/guardian address">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Parent/Guardian Occupation:</label>
+                    <input type="text" id="parentOccupation" placeholder="Enter occupation">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Home/Office Address:</label>
+                    <input type="text" id="officeAddress" placeholder="Enter home/office address">
+                    <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Parent/Guardian Contact:</label>
+                    <input type="text" id="parentContact" placeholder="Enter contact number">
+                    <small class="error-message"></small>
+                </div>
+
+                <button type="submit">Submit</button>
+
+                <p id="successMsg" class="success-message"></p>
+
+            </form>
+        </div>
+    </aside>
+    <footer class="culture" id="report">
+        <img src="images/G.png" alt="">
+
+        <div class="alone">
+            <h2>Portal</h2>
+            <ul>
+                <li><a href="">Academics</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Address</a></li>
+                <li><a href="">Support</a></li>
+                <li><a href="">Health</a></li>
+            </ul>
+        </div>
+        <div class="divv">
+            <h2>Resources</h2>
+            <ul>
+                <li><a href="">Careers</a></li>
+                <li><a href="">Visit</a></li>
+                <li><a href="">Safety</a></li>
+                <li><a href="">Hygiene</a></li>
+                <li><a href="" class="email">Email: amosolanrewaju
+                        2015@gmail.com</a></li>
+                <li><a href="" class="email">For More Information,contact: 07032448229, 08169889565</a></li>
+            </ul>
+        </div>
+        <div class="divv">
+            <h2>School</h2>
+            <ul>
+                <li><a href="">About</a></li>
+                <li><a href="">Work Shop</a></li>
+                <li><a href="">Volunteer</a></li>
+                <li><a href="">Training</a></li>
+                <li><a href="" id="join-us">Contact</a></li>
+            </ul>
+
+        </div>
+
+        <div class="icon-bar">
+            <a class="active" href="#"><i class="fa fa-home"></i></a>
+            <a href="#"><i class="fa fa-search"></i></a>
+            <a href="#"><i class="fa fa-envelope"></i></a>
+            <a href="#"><i class="fa fa-globe"></i></a>
+        </div>
+
+
+
+    </footer>
+    <h2></h2>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+
+</body>
+
+</html>
